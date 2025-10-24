@@ -21,7 +21,7 @@ Ein vollständiger ToDo-Manager mit Flask REST-API, JSON-Datenspeicherung und mo
 - **Erstellt am**: Zeitstempel der Erstellung
 - **Aktualisiert am**: Zeitstempel der letzten Änderung
 
-## 🛠 Installation
+## Installation
 
 ### Voraussetzungen
 - Python 3.7 oder höher
